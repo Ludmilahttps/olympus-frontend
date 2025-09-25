@@ -1,0 +1,108 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  max-width: 90%;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.5em;
+  cursor: pointer;
+  color: #0D2744;
+}
+
+.modal-content h2 {
+  color: #0D2744;
+  margin-bottom: 20px;
+  font-family: 'Bahir', serif;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #53728A;
+  font-family: 'Pushkin', sans-serif;
+}
+
+.form-group input {
+  width: calc(100% - 22px);
+  padding: 10px;
+  border: 1px solid #B9CFDD;
+  border-radius: 5px;
+  font-size: 1em;
+  font-family: 'Pushkin', sans-serif;
+}
+
+.submit-btn {
+  background-color: #7a0208; /* Destaque/Alerta (Vermelho Vinho) */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: bold;
+  margin-top: 15px;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #a0030a;
+}
+
+.forgot-password, .modal-content p a {
+  color: #53728A;
+  text-decoration: none;
+  margin-top: 10px;
+  display: block;
+  font-family: 'Pushkin', sans-serif;
+}
+
+.forgot-password:hover, .modal-content p a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .modal-content {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .form-group input {
+    width: calc(100% - 20px);
+  }
+}
+
+
